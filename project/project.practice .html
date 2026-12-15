@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            background:black;
+            color:white;
+            padding:3%;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+        header span{
+            color:palevioletred;
+            padding:10px;
+            padding:10px;
+            transition:all 0.3s;
+
+        }
+        nav a{
+            color:white;
+            padding:10px;
+        }
+        nav a:hover{
+            color:palevioletred;
+        }
+        .s1{
+            background: black;
+            color:white;
+            padding:3%;
+            display:flex;
+            align-items: center;
+            font-size: 1.5rem;
+            background-image: url(https://images.pexels.com/photos/634372/pexels-photo-634372.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200);
+            background-position: right center;
+            background-size: 100%;
+
+        }
+        .s1>div{
+            flex-basis: 50%;
+        }
+        .s1 span{
+            color:palevioletred;
+        }
+        .s1 img{
+            width:105%;
+            height:125%;
+        }
+        .btn1{
+            padding:10px;
+            color:white;
+            background: transparent;
+            transition: all 0.2s;
+        }
+        .btn1{
+            background: palevioletred;
+            color:black;
+        }
+        .btn1:hover{
+            transform: translate(0,-5px);
+        }
+
+        .right{
+            height: 500px;
+            width: 500px;
+            background-size: 100% 100%;
+
+        }
+    </style>
+</head>
+<body>
+    
+</body>
+<header>
+    <h1>
+        <span>port</span>folio</h1>
+        <nav>
+            <a href="">home</a>
+            <a href="">about</a>
+            <a href="">service</a>
+            <a href="">contact</a>
+            <a href="">login</a>
+            <a href="">regsiter</a>
+
+        </nav>
+        </header>
+        <section class="s1">
+            <div>
+                <h1>Hello,
+                    It's Me CoderGirl
+                </h1>
+                <p>I'am Web Developer & Designer.I Will Make Your project Beautiful And Attractive,
+                    You Can Find Me On GitHub.
+                </p>
+                <button class="btn1">Hire Me</button>
+            </div>
+            <div class="right">
+                <!-- <img src="https://images.pexels.com/photos/634372/pexels-photo-634372.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200" alt=""> -->
+            </div>
+
+        </section>
+</html>

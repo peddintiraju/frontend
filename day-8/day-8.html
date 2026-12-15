@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* absolute units -- fixed 
+        cm
+        mm
+        m
+        inch
+        px
+
+        relative units
+        1) percantages -- it will always depends on the parent
+        width,margin,padding
+        2) viewport
+        it will always depends on viewport screen
+        width:100vw;
+        height:100vh;
+        3) rem-- fontsizes
+        1rem
+        2rem
+
+        default--16px
+        1rem=1*16
+        2rem=2*16
+        */
+        
+
+        .parent{
+            background:lightpink;
+            display:flex;
+            flex-direction: row-reverse;
+            flex-direction: column;
+            flex-direction: column-reverse;
+            flex-direction: row;
+            gap:20px;
+            justify-content: center;
+            justify-content: end;
+            justify-content: start;
+            justify-content: space-evenly;
+            justify-content: space-between;
+            justify-content: space-around;
+            height: 100vh;
+            align-items: stretch;
+            align-items: start;
+            align-items: end;
+            align-items: center;
+            flex-wrap: wrap;
+            flex-wrap: wrap-reverse;
+            align-content: center;
+            align-content: end;
+            align-content: start;
+            align-content: space-between;
+            align-content: space-around;
+            align-content: space-evenly;
+            flex-flow: wrap row-reverse;
+        } 
+        .child{
+
+            background:darkred;
+            padding:20px;
+            flex-basis:25%;
+        }
+        header{
+            background:lightblue;
+            padding:20px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        section{
+            height: 100px;
+            background:lightseagreen;
+            padding:30px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+   </style>
+</head>
+<body>
+    <header>
+        <h1>Company Name</h1>
+        <nav>
+            <button>home</button>
+            <button>about</button>
+            <button>service</button>
+        </nav>
+    </header>
+    <section>
+        <div>
+            <h1>Title</h1>
+            <p>lorem ipsum,dolor sit amet</p>
+        </div>
+    </section>
+    <div class="parent">
+        <div class="child">Html</div>
+        <div class="child">Css</div>
+        <div class="child">Js</div>
+        <div class="child">React</div>
+
+        
+        <div class="child">Html</div>
+        <div class="child">Css</div>
+        <div class="child">Js</div>
+        <div class="child">React</div>
+
+         <div class="child">Python</div>
+        <div class="child">Css</div>
+        <div class="child">Js</div>
+        <div class="child">React</div>
+
+         <div class="child">Html</div>
+        <div class="child">Css</div>
+        <div class="child">Js</div>
+        <div class="child">React</div>
+        
+
+
+    </div>
+    
+</body>
+</html>

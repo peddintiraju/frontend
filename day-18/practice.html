@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<div id ="detailes"></div>
+<div id="marks"></div>
+<div id="check num"></div>
+<body>
+    <script>
+        // task 1
+        let name=prompt("enter your name")
+        let age=+prompt("enter your age")
+        let city=prompt("enter your city")
+       
+        let a=document.getElementById("detailes")
+        a.innerHTML=`hello my name is ${name} i am ${age} years old iam from  ${city}`
+        a.style.color='blue'
+        a.style.background='yellow'
+        a.style.padding='20px'
+
+    </script>
+
+    <script>
+        // task 2
+        let name2=prompt("enter your name")
+        let marks=+prompt("enter your marks")
+        if (marks>70){
+            grade="A grade"
+        }
+        else if (marks>35){
+            grade="B grade"
+        }
+        else{
+            grade="Fail"
+        }
+    
+        let b=document.getElementById("marks")
+        b.innerHTML=`hello ${name} for your ${marks} marks the grade is ${grade}` 
+        b.style.color='yellow'
+        b.style.background='red'
+        b.style.padding='20px'
+
+        
+    </script>
+    <script>
+        // task 3
+        let number=+prompt("enter number")
+        let type;
+        if (number%2==0){
+            type='even'
+        }else{
+            type='odd'
+        }
+        let c=document.getElementById("check num")
+        c.innerHTML=`it is ${type} number`
+        c.style.color='blue'
+        c.style.background='yellow'
+        c.style.padding='20px'
+
+
+    </script>
+    <script>
+        // task 4
+        for(let i=1;i<=50;i++){
+    console.log(i)
+    }
+
+    for(let l=2;l<=50;l+2){
+    console.log(l)
+    }
+
+    for(let j=1;j<50;1+1){
+        console.log(j)
+    }
+      
+    </script>
+</body>
+</html>

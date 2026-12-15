@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">hello. page</h1>
+    <div id="grading">sum</div>
+    <script>
+        // let inp1=prompt('enter a num')
+        // let inp2=prompt('enter a num')
+        // console.log(inp1,inp2)
+      
+        // let inp3=+prompt('enter a num')
+        // let inp4=+prompt('enter a num')
+        // console.log(inp3+inp4)
+
+// let student = false
+// if(student){
+//     console.log('access granted for the portal')
+// }
+
+// if (student){
+//     console.log('acces granted for the portal')
+// }
+// else{
+//     console.log('access denied')
+// }
+
+let name=prompt('enter your name')
+let marks=+prompt('enter your marks')
+if (marks>75 && marks<100){
+    grade="A grade"
+}else if (marks > 35){
+    grade="B grade"
+}else{
+    grade="F grade"
+}
+console.log(grade,marks,name)
+console.log(`hello ${name} for your ${marks} marks the grade is ${grade}` )
+
+ let a=document.getElementById('title')
+ a.innerHTML='welcome to the  web page'
+ a.style.color='blue'
+ a.style.background='orange'
+ a.style.padding='20px'
+ console.log(a)
+
+let b=document.getElementById('grading')
+b.innerHTML=`hello ${name} for your ${marks} marks the grade is ${grade}`
+b.style.color='blue'
+b.style.background='yellow'
+b.style.padding='20px'
+
+for(let i=0;i<=10;i++){
+    console.log(i)
+}
+
+let j=10
+while(j<=20){
+    console.log(j)
+    j++
+}
+    </script>
+</body>
+</html>

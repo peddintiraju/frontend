@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // task 1
+        //create a function greet() that display:
+        function greet(){
+            console.log("welcome to javascript")
+        }
+        greet()
+
+        // task 2
+        // create  a function student details(name,age,course)
+        // display student details using template literals.
+         
+        function studentdetail (name,age,course{
+            name=prompt("enter your name")
+            age=+prompt("enter your age")
+            course=prompt("enter your course")
+
+            let output=`
+            <div>
+                <h1>${name}</h1>
+                <h1>${age}</h1>
+                <h1>${course}</h1>
+                </div>
+
+                `
+                let details=document.getElementById("details")
+                details.innerHTML +=output
+
+        }
+        studentdetails()
+
+         //task3
+        /*Create the following functions:
+            add(a, b)
+            sub(a, b)
+            mul(a, b)
+            div(a, b)
+            Return the result and display it using console.log().
+        */
+        function add(a, b){
+            a = +prompt("Enter 1st num: ")
+            b = +prompt("Enter 2nd num: ")
+            c = a+b
+            return c;
+        }
+        console.log(add())
+        
+
+        function mul(a, b){
+            a = +prompt("Enter 1st num: ")
+            b = +prompt("Enter 2nd num: ")
+            c = a * b
+            return c;
+        }
+        console.log(mul())
+        
+
+        function sub(a, b){
+            a = +prompt("Enter 1st num: ")
+            b = +prompt("Enter 2nd num: ")
+            c = a-b
+            return c;
+        }
+        console.log(sub())
+        
+
+        function div(a, b){
+            a = +prompt("Enter 1st num: ")
+            b = +prompt("Enter 2nd num: ")
+            c = a/b
+            return c;
+        }
+        console.log(div())
+        
+    </script>
+</body>
+</html>

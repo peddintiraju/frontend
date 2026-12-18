@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr=['html','css','js']
+        console.log(arr)
+
+        console.log(arr[0]) // html
+        console.log(arr[1]) // css
+        console.log(arr[-1]) // undefind
+
+        arr[0]='html4'
+
+        arr[3]='react'
+        arr[4]='python'
+        console.log(arr)
+
+        console.log(arr.length)
+        console.log(arr.at(0))
+        console.log(arr.at(-1))
+
+        arr.splice(-1,1)
+
+        arr.splice(0,3,'python','java','mongodb')
+
+        arr.splice(3,0,'html','css','javascript')
+
+        arr.push('bootstrap')
+        arr.push('tailwind css')
+        arr.pop()
+        arr.unshift('web fundamental')
+        arr.unshift('basics')
+        arr.shift()
+        console.log(arr)
+
+        console.log(arr.reverse())
+        console.log(arr.join(' '))
+        console.log(arr.join('-'))
+        console.log(arr.join(' tech  '))
+        console.log(arr.concat(['mysql'],['flask']))
+
+        console.log(arr)
+        let arr2=[['html','css',['js',['react',['sql']]]]]
+        console.log(arr2.flat(4))
+
+        console.log(arr.indexOf('js'))
+        console.log(arr.includes('bootstrap'))
+        console.log(arr.includes('Bootatrap'))
+
+        let obj={
+            name:'john',
+            age:20
+            
+        }
+
+        console.log(obj)
+
+        console.log(obj.name)
+        console.log(obj['name'])
+
+        // add
+        obj.age='25'
+        obj['city']='hyd'
+
+
+        // modify
+        obj['city']='vizag'
+
+
+        // delete
+        delete obj['age']
+
+        // add the all key of object in an array
+        console.log(Object.keys(obj))
+
+        // add the all values of object in an array
+        console.log(Object.values(obj))
+
+        // it will add each key value pairs into an array
+        console.log(Object.entries(obj))
+
+        let obj2={
+            name:'jessy'
+        }
+
+        // it will allow the only modification
+        // object.seal(obj2)
+
+        //it wont allow add,delete and modification
+        // Object.freeze(obj2)
+
+         obj2.name='jessyyyy'
+         obj2.age=25
+         obj.age=26
+         delete obj2.name
+        console.log(obj2)
+        </script>
+</body>
+</html>

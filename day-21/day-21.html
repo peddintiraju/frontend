@@ -7,15 +7,54 @@
 </head>
 <body>
     <script>
+        /* types of functions
+        1) named functions
+        : function sum(a,b){
+        return a+b
+        }
+        console.log(sum(1,2))
+
+
+        2) arrow functions
+        : it is concise way of writing a functioin with a simple syntax
+        let sum(a,b)=>{
+        return a+b
+        }
+        console.log(sum(1,2))
+
+
+        3) anonomous function
+        : when a function is defined without a function name
+        let div =(a,b){
+        return a/b
+        }
+        div(5,2)
+
+        4) self invoking function(iife)
+        : when function calls automatically when the page loads
+        (declaration)()
+
+        5) callback function
+        : when a function is passed to another function as an argument and later
+        executes in the outer fucnction
+        
+        */
+
+
+
+
+
         let sum=(a,b)=>{
             return a+b
         }
         console.log(sum(1,2))
         console.log(sum(3,2))
 
+        // we can eliminate (),{},and return
         let mul=a=>a*a
         console.log(mul(5))
 
+        // anonomous
         let div=function(a,b){
             return a/b
         }

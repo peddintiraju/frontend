@@ -1,1 +1,1 @@
-console.log('hello from external')
+console.log('hello from externals')

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="parent">
+    <h1 id="name">name</h1>
+    <div id="instructions"></div>
+    <div id="ingeredients"
+</div>
+    <script>
+     async function getapidata(){
+        let recipes=document.getElementById('recipes')
+        let url=`https://dummyjson.com/recipes`
+        let res=await fetch(url)
+        let finalres=await res.json()
+
+        console.log(finalres)
+     }
+     getapidata()
+
+
+
+
+    </script>
+</body>
+</html>

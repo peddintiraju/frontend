@@ -1,63 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        header{
+        header {
             background-color: beige;
             color: maroon;
             display: flex;
             justify-content: space-between;
             align-items: center;
+
+        }
+
+        header a {
+            color: maroon;
+            padding: 0px 15px;
+            text-decoration: none;
+        }
+
+        .parent {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+
+        .child {
+            background-color: lightyellow;
+            margin: 20px;
+            padding: 10px ;
+        }
+        img{
+            padding:20px;
+            height: 80% ;
+            width: 80%;
             
-    }
-    header a {
-        color: black;
-        padding: 0px 15px;
-        text-decoration: none;
-    }
-   
+        }
+        .content{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin: 30px;
+        }
     </style>
 </head>
+
 <body>
     <!--navbar-->
     <header>
         <h1>IT Sloutions</h1>
         <div>
-        <a href="home">home</a>
-        <a href>about</a>
-        <a href>contact</a> 
-        <a href>service</a>
+            <a href="home">home</a>
+            <a href="about">about</a>
+            <a href="contact">contact</a>
+            <a href="service">service</a>
 
         </div>
     </header>
     <!--cards-->
-     <sction class="parent">
-       <div class="child"> 
-        <h1></h1>
-        <h3></h3>
-        <p></p>
-    </div>
-      <div class="child"> 
-        <h1></h1>
-        <h3></h3>
-        <p></p>
-    </div>
-      <div class="child"> 
-        <h1></h1>
-        <h3></h3>
-        <p></p>
-    </div>
-      <div clas="child"> 
-        <h1></h1>
-        <h3></h3>
-        <p></p>
-    </div>
+    <sction class="parent">
+        <div class="child">
+             <div>
+                    <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/logos/services/geodis-800x450.jpg" alt="">
+                </div>
+            <h4>Deep, real-time visibility</h4>
+            <p>Cisco IQ gives us the visibility, lifecycle intelligence,<br>
+                and security awareness we need.</p>
+               
+        </div>
+        <div class="child">
+            <div>
+                <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/logos/services/workday-800x450.jpg" alt="">
+            </div>
+            <h4>A more secure network</h4>
+            <p>I cannot imagine going back to a life without Cisco CX.</p>
+            
+        </div>
+        <div class="child">
+            <div><img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/logos/services/fiserv-800x450.jpg" alt=""></div>
+            <h4>Faster configurations</h4>
+            <p>That level of engagement that we get when we interact with Cisco,<br>
+                is top-notch in the industry.</p>
+               
+        </div>
+        <div class="child">
+             <div > <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/logos/services/puntonet-800x450.jpg" alt=""></div>
+            <h4>Bridging the digital divide</h4>
+            <p>We have streamlined our processes to make day-to-day operations more efficient,<br>
+                which helps us achieve cost savings.</p>
+        </div>
 
 
-     </sction>
-    
+    </sction>
+    <section class="content">
+        <div>
+            <h1>Cisco Professional Services</h1>
+            <p>Bring together AI and human expertise to accelerate your entire technology <br>
+                  lifecycle and drive  continuous innovation.
+                 Close the gap from potential to performance.Cisco Professional Services enables <br>
+                  up to 98% automated change success, 5 times faster implementation, and access to a global team of more than 9,500 <br>
+                   certified engineers dedicated to your goals.</p>
+        </div>
+        <div>
+            <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/heroes/services/cisco-professional-services-hero-1600x900.png" alt="">
+        </div>
+    </section>
+
 </body>
+
 </html>
